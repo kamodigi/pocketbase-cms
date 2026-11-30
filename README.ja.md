@@ -266,7 +266,7 @@ pbcms.Register(app)
 
 ## 開発
 
-必要なもの：Node.js 22 以上と pnpm。Go パッケージには Go 1.27 以上が必要です。
+必要なもの：Node.js 22.13 以上と pnpm。Go パッケージには Go 1.27 以上が必要です。
 
 ```sh
 pnpm install

@@ -1,5 +1,5 @@
 # Development PocketBase: the official binary, nothing else. See compose.yaml.
-FROM alpine:3.24 AS downloader
+FROM alpine:3.25 AS downloader
 
 ARG PB_VERSION
 ARG TARGETARCH
@@ -8,7 +8,7 @@ COPY download-pocketbase.sh /usr/local/bin/download-pocketbase.sh
 RUN apk add --no-cache ca-certificates curl unzip \
 	&& download-pocketbase.sh "${PB_VERSION}" "${TARGETARCH}" /pb
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates tzdata wget
 
